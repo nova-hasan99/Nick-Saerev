@@ -1078,7 +1078,7 @@ const handleLiveChatMessage = async (messageText: string) => {
           <div className="flex gap-2 mt-4 overflow-x-auto pb-2">
             {[
               'Hello! 👋',
-              'How you equipping parents with a new way for solving challenge?',
+              'How can I systematize my business in four weeks—what’s the exact process?',
               'What can you do? 🤔',
             ].map((suggestion) => (
               <button
